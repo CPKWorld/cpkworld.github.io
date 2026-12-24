@@ -1,0 +1,91 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.460
+A clot blocks an artery,
+reducing blood flow to brain tissue.
+
+2
+00:00:03.500 --> 00:00:06.350
+At the same time after stroke,
+tissue viability can differ.
+
+3
+00:00:06.400 --> 00:00:08.250
+CT perfusion tracks injected contrast
+as it passes through the brain.
+
+4
+00:00:08.280 --> 00:00:10.420
+It adds radiation exposure,
+scan time and cost.
+
+5
+00:00:10.450 --> 00:00:12.930
+Can we simulate contrast passage
+from non-contrast CT alone?
+
+6
+00:00:12.960 --> 00:00:16.380
+CPKWorld is a world model
+for cerebral perfusion.
+
+7
+00:00:16.420 --> 00:00:18.360
+Arterial contrast peaks
+at different times across patients.
+
+8
+00:00:18.400 --> 00:00:20.860
+Four landmarks from training scans
+define a shared kinetic clock.
+
+9
+00:00:20.900 --> 00:00:22.900
+Only NCCT is needed at inference.
+No CTP or measured AIF is required.
+
+10
+00:00:22.940 --> 00:00:25.930
+A shared transition model advances
+the initial state through four phases.
+
+11
+00:00:25.970 --> 00:00:28.570
+A shared decoder renders
+each state as a predicted CTP frame.
+
+12
+00:00:28.610 --> 00:00:30.800
+A neural ODE fills in the trajectory
+between the four states.
+
+13
+00:00:30.840 --> 00:00:33.300
+The same decoder can render observations
+along the continuous trajectory.
+
+14
+00:00:33.340 --> 00:00:38.960
+CPKWorld estimates cerebral blood flow and delay
+directly from the latent trajectory.
+
+15
+00:00:39.000 --> 00:00:42.220
+The trajectory also provides features
+for other tasks.
+
+16
+00:00:42.260 --> 00:00:44.410
+The world model stays frozen
+across six tasks.
+
+17
+00:00:44.450 --> 00:00:46.900
+These cover treatment eligibility,
+tissue fate and prognosis.
+
+18
+00:00:46.940 --> 00:00:50.000
+The goal is to support stroke triage
+when CT perfusion is unavailable.
