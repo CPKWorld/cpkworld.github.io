@@ -8,6 +8,7 @@ button,input,select{font:inherit;color:inherit}button,a{touch-action:manipulatio
 button,a,select{transition:color .18s,background-color .2s,box-shadow .2s,border-color .2s,opacity .18s}
 button:focus-visible,a:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #488afd;outline-offset:4px}img,video,canvas{display:block;max-width:100%}
 video{-webkit-user-drag:none;user-select:none}
+img{-webkit-user-drag:none;user-select:none}
 h1,h2,h3,p,pre{margin:0}h1,h2,h3{font-weight:500;line-height:1.12;letter-spacing:-.035em;text-wrap:balance}h2{font:500 clamp(2.45rem,3.7vw,3.32rem)/1.06 var(--serif);letter-spacing:-.045em}h3{font-weight:620;font-size:1.28rem;letter-spacing:-.025em}
 p{color:var(--text)}[hidden]{display:none!important}.defs{width:0;height:0;position:absolute}.ico{width:1.23em;height:1.23em;display:inline-block;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle;flex:none}
 .wrap{width:min(1240px,89.5%);margin-inline:auto}

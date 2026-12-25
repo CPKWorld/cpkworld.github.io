@@ -8,6 +8,12 @@ $$('video').forEach(video=>{
  video.addEventListener('dragstart',e=>e.preventDefault());
  video.addEventListener('contextmenu',e=>e.preventDefault());
 });
+document.addEventListener('dragstart',e=>{
+ if(e.target instanceof Element&&e.target.closest('img'))e.preventDefault();
+});
+document.addEventListener('contextmenu',e=>{
+ if(e.target instanceof Element&&e.target.closest('img'))e.preventDefault();
+});
 function choose(key,val){$$('[data-'+key+']').forEach(b=>b.setAttribute('aria-pressed',b.dataset[key]===String(val)))}
 function action(key,fn){$$('[data-'+key+']').forEach(b=>b.addEventListener('click',()=>fn(b.dataset[key],b)))}
 function player(b,on,name){let v=on?'pause':'play';if(b.dataset.icon===v)return;b.dataset.icon=v;b.innerHTML=icon(v);b.setAttribute('aria-label',(on?'Pause ':'Play ')+name)}
